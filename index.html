@@ -6,7 +6,7 @@
 	<meta name="description" content="Your description goes here">
 	<meta name="keywords" content="one, two, three">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Blank Template</title>
+	<title>Car Maintenance Tracker</title>
 	<link rel="stylesheet" href="css/reset.css">
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,88 @@
 </head>
 
 <body>
+	<header>
 		
+		<span><img class="car-logo" src="assets/car-side.svg" alt="car logo">Auto Maintenance Tracker</span>
+		<nav>
+			<ul>
+				<li><img src="assets/alerts.svg">Alerts</li>
+				<li><img src="assets/user.svg">Account</li>
+			</ul>
+		</nav>
+	</header>		
+	<main>
+		<!-- <section class="lead-car-info">
+			<span><img src="" alt="car logo">My Car</span>
+			<h1 class="car-nickname">Daily Driver</h1>
+			<dl class="lead-mileage">
+				<dt>Current Mileage: </dt>
+				<dd>68,450 mi</dd>
+			</dl>
+			<p class="car-title">2021 Toyota Camry SE</p>
+		</section> -->
+		<section class="lead-car-info">
+			<a href="#" class="change-vehicle">
+				<img class="car-logo" src="assets/car-side.svg" alt="car logo">
+				Change Vehicle
+			</a>
+			<!-- or later: <button type="button" class="change-vehicle">Change Vehicle</button> -->
+
+			<h1 class="car-nickname">Daily Driver</h1>
+			<p class="car-title">2021 Toyota Camry SE</p>
+
+			<dl class="lead-mileage">
+				<dt>Current Mileage</dt>
+				<dd>68,450 mi</dd>
+			</dl>
+		</section>
+
+
+		<section class="add-log">
+			<button type="button"><img src="assets/document-plus.svg" alt="plus page">  Add Maintenance Log</button>
+		</section>
+
+		<section class="recent-activity">
+			<div class="recent-activity-header">
+				<h2>Recent Activity</h2>
+				<span>View All ></span>
+			</div>
+			<div class="recent-log">
+				<img src="assets/calendar.svg" alt="calendar-logo">
+				<div class="log-date-type">
+					<span class="log-date">May 12, 2024</span>
+					<span class="log-type">Oil Change</span>
+				</div>
+				<span class="mileage">68,450 mi</span>
+			</div>
+			<div class="recent-log">
+				<img src="assets/calendar.svg" alt="calendar-logo">
+				<div class="log-date-type">
+					<span class="log-date">Apr 18, 2024</span>
+					<span class="log-type">Tire Rotation</span>
+				</div>
+				<span class="mileage">67,920 mi</span>
+			</div>
+			<div class="recent-log">
+				<img src="assets/calendar.svg" alt="calendar-logo">
+				<div class="log-date-type">
+					<span class="log-date">Mar 5, 2024</span>
+					<span class="log-type">Cabin Air Filter Replacement</span>
+				</div>
+				<span class="mileage">66,810 mi</span>
+			</div>
+			<div class="recent-log">
+				<img src="assets/calendar.svg" alt="calendar-logo">
+				<div class="log-date-type">
+					<span class="log-date">Feb 14, 2024</span>
+					<span class="log-type">Brake Inspection</span>
+				</div>
+				<span class="mileage">65,700 mi</span>
+			</div>
+
+		</section>
+
+	</main>
 	<script type="text/javascript" src="js/main.js"></script>
 </body>
 

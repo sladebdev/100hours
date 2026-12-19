@@ -25,20 +25,213 @@ html{
 }
 
 body {
-
+  font-size: 2.5rem;
 }
 
-
+h1{
+  font-size:4rem;
+  font-weight: 700;
+}
 /******************************************
 /* LAYOUT
 /*******************************************/
+
+img.car-logo{
+  height: 30px;
+  margin-right: 10px;
+}
+
+.change-vehicle,
+header > span{
+  display: flex;
+  align-items: center;
+}
+/*** header ***/
+
 header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.6rem 2.4rem;
+  border: 3px solid gray;
+}
+header nav ul li{
+  display: flex;
+  align-items: center;
+}
+main{
+  width: 1200px;
+  margin: 0 auto;
+  padding: 50px 0;
+}
+header img {
+  height: 3.2rem;
+  margin-right: 1.2rem;
+}
+
+header span {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1.6rem;
+}
+
+.lead-car-info{
+  height: 200px;
+}
+
+.add-log{
+  height: 100px;
+}
+.add-log button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add-log button img{
+  height: 40px;
+  margin-right: 10px;
+}
+
+.add-log button:hover{
+  cursor: pointer;
+}
+/******
+lead car info
+****/
+.lead-car-info > *{
+  margin: 20px 0;
+}
+.lead-car-info dl > *{
+  display: inline-block;
+}
+
+.lead-car-info dd{
+  font-weight: 700;
+}
+
+/***** add-log ***/
+.add-log button{
+  width: 100%;
+  height: fit-content;
+  font-size: 3.0rem;
+  padding: 10px 0;
+}
+
+
+/**** recent-activity ***/
+
+/* .recent-activity-header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.recent-activity > *{
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.recent-log{
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
 }
 
-footer {
-
+.recent-activity > *{
+  border: 1px solid black;
+} */
+.recent-activity {
+  margin-top: 3rem;
+  border: 1px solid #e8e8e8;
 }
+
+.recent-activity-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+  padding: 0 0.4rem;
+}
+
+.recent-activity-header h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin: 0;
+  color: #222;
+}
+
+.recent-activity-header span {
+  font-size: 1.8rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.recent-log {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.4rem 0.6rem;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.recent-log:last-child {
+  border-bottom: none;
+}
+
+.recent-log img {
+  width: 2.2rem;
+  height: 2.2rem;
+  flex-shrink: 0;
+  opacity: 0.55;
+}
+
+.log-date-type {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  min-width: 0;
+  gap: 0.3rem;
+}
+
+.log-date {
+  font-size: 2.0rem;
+  color: #777;
+}
+
+.log-type {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #222;
+}
+
+.mileage {
+  margin-left: auto;
+  font-size: 1.8rem;
+  color: #444;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.recent-log:hover {
+  background-color: #fafafa;
+}
+
 
 /******************************************
 /* ADDITIONAL STYLES
