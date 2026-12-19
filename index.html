@@ -17,8 +17,8 @@
 
 <body>
 	<header>
-		<img src="" alt="car logo">
-		<span>Auto Maintenance Tracker</span>
+		
+		<span><img src="" alt="car logo">Auto Maintenance Tracker</span>
 		<nav>
 			<ul>
 				<li>Alerts</li>
@@ -27,17 +27,31 @@
 		</nav>
 	</header>		
 	<main>
+		<!-- <section class="lead-car-info">
+			<span><img src="" alt="car logo">My Car</span>
+			<h1 class="car-nickname">Daily Driver</h1>
+			<dl class="lead-mileage">
+				<dt>Current Mileage: </dt>
+				<dd>68,450 mi</dd>
+			</dl>
+			<p class="car-title">2021 Toyota Camry SE</p>
+		</section> -->
 		<section class="lead-car-info">
-			<img src="" alt="car logo">
-			<span>My Car</span>
-			<h1>Daily Driver</h1>
-			<span>Current Mileage: 68,450mi</span>
-			<ul class="car-info">
-				<li>2021</li>
-				<li>Toyota</li>
-				<li>Camry SE</li>
-			</ul>
+			<a href="#" class="change-vehicle">
+				<img src="" alt="car logo">
+				Change Vehicle
+			</a>
+			<!-- or later: <button type="button" class="change-vehicle">Change Vehicle</button> -->
+
+			<h1 class="car-nickname">Daily Driver</h1>
+			<p class="car-title">2021 Toyota Camry SE</p>
+
+			<dl class="lead-mileage">
+				<dt>Current Mileage</dt>
+				<dd>68,450 mi</dd>
+			</dl>
 		</section>
+
 
 		<section class="add-log">
 			<button type="button"><img src="" alt="plus page">Add Maintenance Log</button>
@@ -78,7 +92,7 @@
 					<span class="log-date">Feb 14, 2024</span>
 					<span class="log-type">Brake Inspection</span>
 				</div>
-				<span class="mileage">65,700</span>
+				<span class="mileage">65,700 mi</span>
 			</div>
 
 		</section>
