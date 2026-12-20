@@ -26,8 +26,12 @@ html{
 
 body {
   font-size: 2.5rem;
+  background: rgb(247,247,247);
+  font-family: "Figtree", sans-serif;
 }
-
+header{
+  background: white;
+}
 h1{
   font-size:4rem;
   font-weight: 700;
@@ -53,7 +57,7 @@ header {
   align-items: center;
   justify-content: space-between;
   padding: 1.6rem 2.4rem;
-  border: 3px solid gray;
+  border: 1px solid rgb(236,236,236);
 }
 header nav ul li{
   display: flex;
@@ -93,12 +97,15 @@ header nav a {
 }
 
 .add-log{
-  height: 100px;
+  height: fit-content;
+  background: white;
 }
 .add-log button{
   display: flex;
   align-items: center;
   justify-content: center;
+  background: white;
+  border-radius: 10px;
 }
 .add-log button img{
   height: 40px;
@@ -158,6 +165,8 @@ lead car info
 .recent-activity {
   margin-top: 3rem;
   border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  background: white;
 }
 
 .recent-activity-header {
@@ -165,7 +174,8 @@ lead car info
   align-items: center;
   justify-content: space-between;
   margin-bottom: 1.2rem;
-  padding: 0 0.4rem;
+  padding: 20px;
+  border-bottom: 1px solid #e8e8e8;
 }
 
 .recent-activity-header h2 {
@@ -185,8 +195,10 @@ lead car info
   display: flex;
   align-items: center;
   gap: 1.2rem;
-  padding: 1.4rem 0.6rem;
+  padding: 10px 20px;
   border-bottom: 1px solid #e8e8e8;
+}
+.recent-log > img{
 }
 
 .recent-log:last-child {
@@ -206,7 +218,7 @@ lead car info
   align-items: flex-start;
   flex: 1;
   min-width: 0;
-  gap: 0.3rem;
+  gap: 1rem;
 }
 
 .log-date {
